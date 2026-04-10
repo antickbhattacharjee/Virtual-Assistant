@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">VirtualManager</string>
+
+    <string name="title">Virtual Manager</string>
+    <string name="activate">Activate Assistant</string>
+    <string name="deactivate">Deactivate Assistant</string>
+    <string name="water">Start Water Reminder</string>
+</resources>
